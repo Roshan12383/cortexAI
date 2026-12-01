@@ -4,7 +4,7 @@ import User from "../models/user.model.js";
 import crypto from "node:crypto";
 import redis from "../../../shared/redis/redis.js";
 
-const isProduction = process.env.NODE_ENV === "production";
+const isProduction = process.env.NODE_ENV === "production" || process.env.RENDER === "true";
 
 export const login=async(req,res)=>{
 
