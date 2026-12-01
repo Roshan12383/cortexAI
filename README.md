@@ -25,4 +25,5 @@ CortexAI is a full-stack AI platform designed to deliver intelligent assistance 
 
 ## 👤 Author
 Roshan Kumar
+
 Email - roshankumawat1827@gmail.com
