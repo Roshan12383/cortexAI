@@ -1,4 +1,11 @@
 # CortexAI - Multi-Agent AI Platform
+
+![MERN](https://img.shields.io/badge/MERN-3FA037?style=for-the-badge&logo=mongodb&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
 CortexAI is a full-stack AI platform designed to deliver intelligent assistance through multi-agent workflows and a microservices-based architecture. It combines AI-powered conversations, coding assistance, document generation, image analysis, and subscription management in a unified workspace.
 
 ## ⭐ Project Highlights
